@@ -31,14 +31,14 @@
     "@fastify/swagger": "^9.7.0",
     "@fastify/swagger-ui": "^5.2.5",
     "@gato/shared": "workspace:*",
-    "@supabase/supabase-js": "^2.103.3",
+    "@supabase/supabase-js": "^2.108.2",
     "ai": "^6.0.168",
     "dotenv": "^17.4.2",
     "drizzle-orm": "^0.45.2",
-    "fastify": "^5.8.5",
+    "fastify": "^5.9.0",
     "fastify-type-provider-zod": "^6.1.0",
     "postgres": "^3.4.9",
-    "zod": "^4.3.6"
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.2",
@@ -46,12 +46,12 @@
     "@types/node": "^25.6.0",
     "drizzle-kit": "^0.31.10",
     "eslint": "^9.39.2",
-    "globals": "^17.5.0",
-    "msw": "^2.13.4",
+    "globals": "^17.7.0",
+    "msw": "^2.14.6",
     "testcontainers": "^11.14.0",
-    "tsx": "^4.21.0",
+    "tsx": "^4.22.4",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.58.2",
-    "vitest": "^4.1.4"
+    "typescript-eslint": "^8.62.0",
+    "vitest": "^4.1.9"
   }
 }
